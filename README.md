@@ -11,8 +11,8 @@ LƯU Ý:
 <img width="467" height="346" alt="image" src="https://github.com/user-attachments/assets/7628d82f-bfe5-4bc8-aa3f-48d19e538778" />
 
 3. Ứng dụng vẫn trong quá trình phát triển nên có thể sẽ có lỗi hãy tự ý thức về thao tác của bạn tôi sẽ không chịu trách nghiệm về
-4. việc khiến máy bạn phải cài lại win đâu :3
-5. Hiện tại nó chỉ được chạy thử trên windows 10 22H2 
+việc khiến máy bạn phải cài lại win đâu :3
+4. Hiện tại nó chỉ được chạy thử trên windows 10 22H2 
 Hãy chạy file build.bat để cài đặt và app này yêu cầu .NET 11 Desktop Runtime x64
 HÃY TẢI Ở ĐÂY: https://dotnet.microsoft.com/en-us/download/dotnet/11.0
 NẾU CÓ RỒI THÌ THÔI KHÔNG CẦN PHẢI TẢI
